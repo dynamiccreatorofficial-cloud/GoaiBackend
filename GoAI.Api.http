@@ -1,0 +1,6 @@
+@GoAI.Api_HostAddress = http://localhost:5228
+
+GET {{GoAI.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
